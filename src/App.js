@@ -1,8 +1,9 @@
+import Login from './pages/Login';
+
 const App = () => {
   return (
     <div>
-      <h1>Zoy - Wellness App</h1>
-      <p>Coming soon...</p>
+      <Login />
     </div>
   );
 }
